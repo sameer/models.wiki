@@ -1,12 +1,6 @@
-Welcome to the models wiki!
-
-
-## Prusa Mini Pen Plotter
-
+Welcome to the models wiki! Here you can see previews and download rendered models.
+## prusa_mini_plotter
 ### Preview
-
-![OpenSCAD preview](previews/prusa_mini_plotter.scad.png)
-
+![OpenScad preview](previews/prusa_mini_plotter.png)
 ### Printed
-
-![Prusa Mini Pen Plotter](prints/prusa_mini_plotter.scad.jpg)
+![Printed model](prints/prusa_mini_plotter.jpg)
