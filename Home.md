@@ -7,7 +7,7 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/ignit
 ### Preview
 ![OpenScad preview](previews/igniter_shaft.png)
 ### Printed
-![Printed model](prints/igniter_shaft.jpg)
+![Printed model in action, if available](prints/igniter_shaft.jpg)
 ## Prusa Mini Plotter
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.3mf)
@@ -16,4 +16,4 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/prusa
 ### Preview
 ![OpenScad preview](previews/prusa_mini_plotter.png)
 ### Printed
-![Printed model](prints/prusa_mini_plotter.jpg)
+![Printed model in action, if available](prints/prusa_mini_plotter.jpg)
