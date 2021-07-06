@@ -1,4 +1,13 @@
 Welcome to the models wiki! Here you can see previews and download rendered models.
+## Igniter Shaft
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/igniter_shaft.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/igniter_shaft.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/igniter_shaft.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/igniter_shaft.off)
+### Preview
+![OpenScad preview](previews/igniter_shaft.png)
+### Printed
+![Printed model](prints/igniter_shaft.jpg)
 ## Prusa Mini Plotter
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.3mf)
