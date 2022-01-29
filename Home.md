@@ -1,4 +1,13 @@
 Welcome to the models wiki! Here you can see previews and download rendered models.
+## Air Purifier
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/air_purifier.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/air_purifier.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/air_purifier.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/air_purifier.off)
+### Preview
+![OpenScad preview](previews/air_purifier.png)
+### Printed
+![Printed model in action, if available](prints/air_purifier.jpg)
 ## Igniter Shaft
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/igniter_shaft.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/igniter_shaft.3mf)
