@@ -17,6 +17,15 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/ignit
 ![OpenScad preview](previews/igniter_shaft.png)
 ### Printed
 ![Printed model in action, if available](prints/igniter_shaft.jpg)
+## Joule Sous Vide Cap
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/joule_sous_vide_cap.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/joule_sous_vide_cap.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/joule_sous_vide_cap.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/joule_sous_vide_cap.off)
+### Preview
+![OpenScad preview](previews/joule_sous_vide_cap.png)
+### Printed
+![Printed model in action, if available](prints/joule_sous_vide_cap.jpg)
 ## Midea Ac Adapter
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/midea_ac_adapter.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/midea_ac_adapter.3mf)
