@@ -17,6 +17,15 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/ignit
 ![OpenScad preview](previews/igniter_shaft.png)
 ### Printed
 ![Printed model in action, if available](prints/igniter_shaft.jpg)
+## Midea Ac Adapter
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/midea_ac_adapter.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/midea_ac_adapter.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/midea_ac_adapter.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/midea_ac_adapter.off)
+### Preview
+![OpenScad preview](previews/midea_ac_adapter.png)
+### Printed
+![Printed model in action, if available](prints/midea_ac_adapter.jpg)
 ## Prusa Mini Plotter
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.3mf)
