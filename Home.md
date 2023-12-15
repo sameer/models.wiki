@@ -8,6 +8,15 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/air_p
 ![OpenScad preview](previews/air_purifier.png)
 ### Printed
 ![Printed model in action, if available](prints/air_purifier.jpg)
+## Coat Loop Hanger
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/coat_loop_hanger.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/coat_loop_hanger.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/coat_loop_hanger.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/coat_loop_hanger.off)
+### Preview
+![OpenScad preview](previews/coat_loop_hanger.png)
+### Printed
+![Printed model in action, if available](prints/coat_loop_hanger.jpg)
 ## Igniter Shaft
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/igniter_shaft.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/igniter_shaft.3mf)
