@@ -8,6 +8,15 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/air_p
 ![OpenScad preview](previews/air_purifier.png)
 ### Printed
 ![Printed model in action, if available](prints/air_purifier.jpg)
+## Calphalon Portafilter Funnel
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/calphalon_portafilter_funnel.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/calphalon_portafilter_funnel.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/calphalon_portafilter_funnel.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/calphalon_portafilter_funnel.off)
+### Preview
+![OpenScad preview](previews/calphalon_portafilter_funnel.png)
+### Printed
+![Printed model in action, if available](prints/calphalon_portafilter_funnel.jpg)
 ## Coat Loop Hanger
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/coat_loop_hanger.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/coat_loop_hanger.3mf)
