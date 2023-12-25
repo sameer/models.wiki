@@ -44,6 +44,15 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/midea
 ![OpenScad preview](previews/midea_ac_adapter.png)
 ### Printed
 ![Printed model in action, if available](prints/midea_ac_adapter.jpg)
+## Midea Ac Drain Adapter
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/midea_ac_drain_adapter.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/midea_ac_drain_adapter.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/midea_ac_drain_adapter.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/midea_ac_drain_adapter.off)
+### Preview
+![OpenScad preview](previews/midea_ac_drain_adapter.png)
+### Printed
+![Printed model in action, if available](prints/midea_ac_drain_adapter.jpg)
 ## Prusa Mini Plotter
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.3mf)
