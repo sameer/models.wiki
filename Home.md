@@ -62,6 +62,15 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/midea
 ![OpenScad preview](previews/midea_ac_drain_adapter.png)
 ### Printed
 ![Printed model in action, if available](prints/midea_ac_drain_adapter.jpg)
+## Parametric Net Pot
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/parametric_net_pot.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/parametric_net_pot.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/parametric_net_pot.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/parametric_net_pot.off)
+### Preview
+![OpenScad preview](previews/parametric_net_pot.png)
+### Printed
+![Printed model in action, if available](prints/parametric_net_pot.jpg)
 ## Prusa Mini Plotter
 Downloads: [STL](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.stl)
  | [3MF](https://github.com/sameer/models/releases/download/latest/prusa_mini_plotter.3mf)
