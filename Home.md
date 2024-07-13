@@ -89,3 +89,12 @@ Downloads: [STL](https://github.com/sameer/models/releases/download/latest/prusa
 ![OpenScad preview](previews/prusa_mini_plotter.png)
 ### Printed
 ![Printed model in action, if available](prints/prusa_mini_plotter.jpg)
+## Wifi Qr Code Card
+Downloads: [STL](https://github.com/sameer/models/releases/download/latest/wifi_qr_code_card.stl)
+ | [3MF](https://github.com/sameer/models/releases/download/latest/wifi_qr_code_card.3mf)
+ | [AMF](https://github.com/sameer/models/releases/download/latest/wifi_qr_code_card.amf)
+ | [OFF](https://github.com/sameer/models/releases/download/latest/wifi_qr_code_card.off)
+### Preview
+![OpenScad preview](previews/wifi_qr_code_card.png)
+### Printed
+![Printed model in action, if available](prints/wifi_qr_code_card.jpg)
